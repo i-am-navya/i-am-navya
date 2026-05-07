@@ -4,7 +4,7 @@ MSc Data & Computational Science | UCD Dublin
 QA Engineer | Python | Selenium | Machine Learning
 
 ### Featured Project
-- [Global Climate Data Analysis using ML]
+- [Global Climate Analysis using ML](https://github.com/i-am-navya/Analyzing-Global-Warming-using-Machine-Learning-and-Statistical-Techniques)
   - XGBoost, Random Forest, SHAP, Python, Pandas
 
 ### Skills
